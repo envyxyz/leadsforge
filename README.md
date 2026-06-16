@@ -27,18 +27,18 @@ Whether you are a freelancer prospecting for web design clients, a sales profess
 
 ## Features
 
-| Feature                         | Description                                                                                  |
-| ------------------------------- | -------------------------------------------------------------------------------------------- |
-| **Website Filter**              | Filter businesses by availability: all, with website, or without website                     |
-| **Rating Filter**               | Set a minimum star rating (0 to 5) to include only quality-rated businesses                  |
-| **Closed Business Detection**   | Automatically identifies and excludes permanently or temporarily closed businesses            |
-| **Business Selection**          | Select individual businesses via checkboxes before exporting: pick exactly the leads you need |
-| **Multi-Location Scanning**     | Enter multiple search queries and scan them all sequentially                                  |
-| **Deep Scan Mode**              | Clicks into each business listing for detailed data: phone, email, social links, hours        |
-| **Social Media Extraction**     | Captures Facebook, Instagram, Twitter/X, LinkedIn, YouTube, and TikTok links (Deep Scan)     |
-| **Rich Results Table**          | Live results displayed in a clean table with ratings, social badges, and website links        |
-| **Multi-Format Export**         | Export to Excel (.xlsx), CSV, or open Google Sheets directly                                  |
-| **Persistent Storage**          | Leads are saved locally: reopen the popup and your data is still there                       |
+| Feature                       | Description                                                                                   |
+| ----------------------------- | --------------------------------------------------------------------------------------------- |
+| **Website Filter**            | Filter businesses by availability: all, with website, or without website                      |
+| **Rating Filter**             | Set a minimum star rating (0 to 5) to include only quality-rated businesses                   |
+| **Closed Business Detection** | Automatically identifies and excludes permanently or temporarily closed businesses            |
+| **Business Selection**        | Select individual businesses via checkboxes before exporting: pick exactly the leads you need |
+| **Multi-Location Scanning**   | Enter multiple search queries and scan them all sequentially                                  |
+| **Deep Scan Mode**            | Clicks into each business listing for detailed data: phone, email, social links, hours        |
+| **Social Media Extraction**   | Captures Facebook, Instagram, Twitter/X, LinkedIn, YouTube, and TikTok links (Deep Scan)      |
+| **Rich Results Table**        | Live results displayed in a clean table with ratings, social badges, and website links        |
+| **Multi-Format Export**       | Export to Excel (.xlsx), CSV, or open Google Sheets directly                                  |
+| **Persistent Storage**        | Leads are saved locally: reopen the popup and your data is still there                        |
 
 ---
 
@@ -53,6 +53,7 @@ Whether you are a freelancer prospecting for web design clients, a sales profess
    - `libs/papaparse.min.js`: PapaParse for CSV export
 
 3. Open Google Chrome and navigate to:
+
    ```
    chrome://extensions/
    ```
@@ -68,6 +69,7 @@ Whether you are a freelancer prospecting for web design clients, a sales profess
 ### Mozilla Firefox (Developer Edition or Nightly)
 
 1. Open Firefox and navigate to:
+
    ```
    about:debugging#/runtime/this-firefox
    ```
@@ -83,6 +85,7 @@ Whether you are a freelancer prospecting for web design clients, a sales profess
 ### Updating Bundled Libraries (Optional)
 
 To update the bundled libraries to their latest versions:
+
 - SheetJS: download from `https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js` and save as `libs/xlsx.full.min.js`
 - PapaParse: download from `https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js` and save as `libs/papaparse.min.js`
 
@@ -118,15 +121,15 @@ To update the bundled libraries to their latest versions:
 
 ### Understanding the Results Table
 
-| Column      | Description                                                                 |
-| ----------- | --------------------------------------------------------------------------- |
-| Checkbox    | Select or deselect the business for export                                  |
-| Business    | Business name                                                               |
-| Email       | Business email address (if detected)                                        |
-| Rating      | Star rating with visual indicator                                           |
-| Website     | Clickable website link, or "None" if no website is found                    |
-| Phone       | Phone number                                                                |
-| Socials     | Clickable badges for Facebook, Instagram, Twitter/X, LinkedIn, YouTube, TikTok |
+| Column   | Description                                                                    |
+| -------- | ------------------------------------------------------------------------------ |
+| Checkbox | Select or deselect the business for export                                     |
+| Business | Business name                                                                  |
+| Email    | Business email address (if detected)                                           |
+| Rating   | Star rating with visual indicator                                              |
+| Website  | Clickable website link, or "None" if no website is found                       |
+| Phone    | Phone number                                                                   |
+| Socials  | Clickable badges for Facebook, Instagram, Twitter/X, LinkedIn, YouTube, TikTok |
 
 ### Export Options
 
@@ -173,13 +176,13 @@ Leadforge/
 
 ## Configuration
 
-| Setting           | Default     | Description                                                       |
-| ----------------- | ----------- | ----------------------------------------------------------------- |
-| Website Filter    | All         | Filter by website availability: All, With, or Without             |
-| Min Rating        | Any (0)     | Minimum star rating threshold (0 to 5, in 0.5 increments)         |
-| Exclude Closed    | Enabled     | Hide businesses flagged as temporarily or permanently closed       |
-| Deep Scan         | Disabled    | Click into each listing for full details (slower but richer data)  |
-| Scroll Depth      | 3x          | Number of scroll iterations to load more results                  |
+| Setting        | Default  | Description                                                       |
+| -------------- | -------- | ----------------------------------------------------------------- |
+| Website Filter | All      | Filter by website availability: All, With, or Without             |
+| Min Rating     | Any (0)  | Minimum star rating threshold (0 to 5, in 0.5 increments)         |
+| Exclude Closed | Enabled  | Hide businesses flagged as temporarily or permanently closed      |
+| Deep Scan      | Disabled | Click into each listing for full details (slower but richer data) |
+| Scroll Depth   | 3x       | Number of scroll iterations to load more results                  |
 
 All settings are automatically saved and restored between sessions.
 
@@ -187,39 +190,39 @@ All settings are automatically saved and restored between sessions.
 
 ## Troubleshooting
 
-| Issue                                      | Solution                                                                                       |
-| ------------------------------------------ | ---------------------------------------------------------------------------------------------- |
-| "Not on Google Maps" error                 | Ensure you are on `google.com/maps` with search results visible                                |
-| No results found                           | Increase the Scroll Depth slider, or verify the search has visible results                     |
-| Missing phone, email, or socials           | Enable Deep Scan mode: card-level data is limited                                              |
-| Extension not appearing                    | Navigate to `chrome://extensions/`, ensure Developer Mode is on, and the extension is enabled  |
-| Export button not working                  | Verify that `libs/xlsx.full.min.js` and `libs/papaparse.min.js` exist in the `libs/` folder    |
-| Scan appears to hang                       | Google Maps may have rate-limited requests. Wait a moment and retry with a lower scroll depth   |
+| Issue                            | Solution                                                                                      |
+| -------------------------------- | --------------------------------------------------------------------------------------------- |
+| "Not on Google Maps" error       | Ensure you are on `google.com/maps` with search results visible                               |
+| No results found                 | Increase the Scroll Depth slider, or verify the search has visible results                    |
+| Missing phone, email, or socials | Enable Deep Scan mode: card-level data is limited                                             |
+| Extension not appearing          | Navigate to `chrome://extensions/`, ensure Developer Mode is on, and the extension is enabled |
+| Export button not working        | Verify that `libs/xlsx.full.min.js` and `libs/papaparse.min.js` exist in the `libs/` folder   |
+| Scan appears to hang             | Google Maps may have rate-limited requests. Wait a moment and retry with a lower scroll depth |
 
 ---
 
 ## Data Fields Captured
 
-| Field            | Source         | Description                               |
-| ---------------- | -------------- | ----------------------------------------- |
-| Business Name    | Card / Detail  | Official business name                    |
-| Category         | Card           | Business type (Restaurant, Plumber, etc.) |
-| Phone            | Card / Detail  | Primary phone number                      |
-| Email            | Card / Detail  | Email address (if visible on Maps)        |
-| Address          | Card           | Street address                            |
-| Rating           | Card           | Star rating (1.0 to 5.0)                  |
-| Total Reviews    | Card           | Number of Google reviews                  |
-| Website          | Card / Detail  | Business website URL                      |
-| Facebook         | Detail         | Facebook page URL                         |
-| Instagram        | Detail         | Instagram profile URL                     |
-| Twitter / X      | Detail         | Twitter or X profile URL                  |
-| LinkedIn         | Detail         | LinkedIn company or profile URL           |
-| YouTube          | Detail         | YouTube channel URL                       |
-| TikTok           | Detail         | TikTok profile URL                        |
-| Business Hours   | Detail         | Operating hours                           |
-| Price Range      | Detail         | Price tier indicator                       |
-| Open Status      | Card / Detail  | Open or Possibly Closed                   |
-| Google Maps URL  | Card           | Direct link to the Maps listing           |
+| Field           | Source        | Description                               |
+| --------------- | ------------- | ----------------------------------------- |
+| Business Name   | Card / Detail | Official business name                    |
+| Category        | Card          | Business type (Restaurant, Plumber, etc.) |
+| Phone           | Card / Detail | Primary phone number                      |
+| Email           | Card / Detail | Email address (if visible on Maps)        |
+| Address         | Card          | Street address                            |
+| Rating          | Card          | Star rating (1.0 to 5.0)                  |
+| Total Reviews   | Card          | Number of Google reviews                  |
+| Website         | Card / Detail | Business website URL                      |
+| Facebook        | Detail        | Facebook page URL                         |
+| Instagram       | Detail        | Instagram profile URL                     |
+| Twitter / X     | Detail        | Twitter or X profile URL                  |
+| LinkedIn        | Detail        | LinkedIn company or profile URL           |
+| YouTube         | Detail        | YouTube channel URL                       |
+| TikTok          | Detail        | TikTok profile URL                        |
+| Business Hours  | Detail        | Operating hours                           |
+| Price Range     | Detail        | Price tier indicator                      |
+| Open Status     | Card / Detail | Open or Possibly Closed                   |
+| Google Maps URL | Card          | Direct link to the Maps listing           |
 
 ---
 
@@ -229,8 +232,6 @@ This extension is provided for educational and personal use only. Automated scra
 
 ---
 
-<div align="center">
-
-**Built by LeadsForge**
+Built by [ameer<3](https://github.com/envyxyz)
 
 </div>
